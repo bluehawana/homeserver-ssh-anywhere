@@ -223,13 +223,9 @@ bash scripts/04-verify-connection.sh    # Checks all methods
 
 ## Screenshots
 
-| WiFi Direct | Cloudflare WARP over 5G | Tailscale |
-|:---:|:---:|:---:|
-| ![WiFi](resources/01-wifi-direct-ssh.jpeg) | ![WARP](resources/02-cellular-5g-warp-ssh.jpeg) | ![Tailscale](resources/03-tailscale-ssh.jpeg) |
-
-| Tailscale Devices | Termius Hosts | CF Zero Trust Dashboard |
-|:---:|:---:|:---:|
-| ![Devices](resources/04-tailscale-devices.jpeg) | ![Hosts](resources/05-termius-hosts.jpeg) | ![Dashboard](resources/06-cloudflare-dashboard.png) |
+| Termius hosts | Cloudflare Zero Trust device settings |
+|:---:|:---:|
+| ![Hosts](resources/05-termius-hosts.jpeg) | ![Dashboard](resources/06-cloudflare-dashboard.png) |
 
 ---
 
